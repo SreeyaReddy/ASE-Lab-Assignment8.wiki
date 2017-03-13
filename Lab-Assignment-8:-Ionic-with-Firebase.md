@@ -1,0 +1,13 @@
+# Ionic Firebase Application
+
+## Objective
+
+The main aim of this tutorial is to develop a ionic application using Firebase. Firebase helps to develop high-quality apps, grow user base. Each feature works independently, and they work even better together. YSlow Analyzer is used to analyze web pages and to improve performance based on a set of rules.
+
+## Softwares/Tools Used:
+
+Brackets,Ionic,Angular JS,YSLOW,Firebase
+
+## Plugins Used - GeoLocation ($cordovaGeolocation), InAppBrowser ($cordovaInAppBrowser)
+
+## About the Application:
