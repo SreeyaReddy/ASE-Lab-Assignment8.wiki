@@ -8,6 +8,8 @@ The main aim of this tutorial is to develop a ionic application using Firebase. 
 
 Brackets,Ionic,Angular JS,YSLOW,Firebase
 
-## Plugins Used - GeoLocation ($cordovaGeolocation), InAppBrowser ($cordovaInAppBrowser)
+## Plugins Used:
+
+ GeoLocation ($cordovaGeolocation), InAppBrowser ($cordovaInAppBrowser)
 
 ## About the Application:
