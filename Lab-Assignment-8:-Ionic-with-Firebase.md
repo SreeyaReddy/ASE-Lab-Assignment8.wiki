@@ -22,6 +22,8 @@ The flow of the application is as follows:
 
 In index page, the login page shows up first and if the user is already an existing user, then the user can log into the application and get redirected to mashup and location page. If not, then the user can register and log into the application using the correct credentials and if the credentials are correct then authentication is done and gets redirected to location page.
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/1.PNG)
+
 ### Mashup page:
 
 In mashup page, the mashup page is the combination of google knowledge graph API and google text to speech API. What happens is that, we enter a query into the search bar and then using google knowledge graph search API, description about the query is returned and that description is read using google text to speech API. This is how the Mashup page works.
@@ -37,6 +39,16 @@ In the login page, we have mainly two fields they are Username and Password and 
 ### Register page:
 
 In register page, we have mainly three fields, they are Username, Password, and Confirm Password and basing on your details validations are cross checked and if everything is okay then these credentials are saved and the user can log in using these credentials.
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/2.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/3.PNG)
+
+
+
+
+
+
 
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/1.PNG)
