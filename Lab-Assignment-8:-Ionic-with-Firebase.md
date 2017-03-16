@@ -32,9 +32,17 @@ In mashup page, the mashup page is the combination of google knowledge graph API
 
 In Location page, we used Cordova geolocation plugin, which returns the coordinates of your current location in latitude and longitude. From location page, the user can be redirected to mashup page and if the user wishes they can log out. This is about Location page.
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/5.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/6.png)
+
 ### Login page:
 
 In the login page, we have mainly two fields they are Username and Password and on adding the correct credentials, the user can log into the application and get redirected to the mashup and location page to get coordinates about the current location and description about the current location.
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/1.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/4.PNG)
 
 ### Register page:
 
