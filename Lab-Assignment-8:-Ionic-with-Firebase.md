@@ -28,6 +28,10 @@ In index page, the login page shows up first and if the user is already an exist
 
 In mashup page, the mashup page is the combination of google knowledge graph API and google text to speech API. What happens is that, we enter a query into the search bar and then using google knowledge graph search API, description about the query is returned and that description is read using google text to speech API. This is how the Mashup page works.
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/7.png)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/8.PNG)
+
 ### Location page:
 
 In Location page, we used Cordova geolocation plugin, which returns the coordinates of your current location in latitude and longitude. From location page, the user can be redirected to mashup page and if the user wishes they can log out. This is about Location page.
