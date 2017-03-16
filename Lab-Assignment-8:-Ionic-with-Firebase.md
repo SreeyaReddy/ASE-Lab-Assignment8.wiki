@@ -27,3 +27,11 @@ Brackets,Ionic,Angular JS,YSLOW,Firebase
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/6.png)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/7.png)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/8.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/9.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/10.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/11.PNG)
