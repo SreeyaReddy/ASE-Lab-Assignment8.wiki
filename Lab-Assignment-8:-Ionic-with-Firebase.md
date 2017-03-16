@@ -10,6 +10,8 @@ Brackets,Ionic,Angular JS,YSLOW,Firebase
 
 ## Plugins Used:
 
- GeoLocation ($cordovaGeolocation), InAppBrowser ($cordovaInAppBrowser)
+ GeoLocation ($cordovaGeolocation)
 
 ## About the Application:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/1.PNG)
