@@ -56,28 +56,7 @@ In register page, we have mainly three fields, they are Username, Password, and 
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/3.PNG)
 
-
-
-
-
-
-
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/1.PNG)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/2.PNG)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/3.PNG)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/4.PNG)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/5.PNG)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/6.png)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/7.png)
-
-![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/8.PNG)
+## YSlow:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment8/blob/master/Documentation/9.PNG)
 
